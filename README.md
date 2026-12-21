@@ -43,6 +43,7 @@ Looking to audit preclinical 3D generative, CAD/CAM, or predictive dental AI stu
 * **Full 12-Item Rubric & 3-Tier Data-Leakage Audit Protocol:** [`quin_ai/QUIN_AI_Rubric.md`](quin_ai/QUIN_AI_Rubric.md)
 * **Blank Scoring Sheet (CSV/Excel-ready):** [`quin_ai/QUIN_AI_Scoring_Template.csv`](quin_ai/QUIN_AI_Scoring_Template.csv)
 * **Automated Dynamic-Rescaling Scorer:** [`quin_ai/score_quin_ai.py`](quin_ai/score_quin_ai.py)
+* **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ```bash
 # Score your own QUIN-AI spreadsheet
