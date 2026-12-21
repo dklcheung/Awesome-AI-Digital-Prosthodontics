@@ -1,0 +1,2 @@
+study_id,domain,study,year,Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10,Q11,Q12,notes
+1,Fixed & Removable Prosthodontics,Example et al. (2026),2026,2,0,1,2,2,1,1,2,NA,2,1,2,"Example row: Q9=NA because only automated geometric metrics (CD/HD) were used; delete before scoring your corpus."

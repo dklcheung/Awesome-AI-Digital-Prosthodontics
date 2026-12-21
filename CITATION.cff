@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+title: "Awesome AI in Digital Prosthodontics: QUIN-AI Appraisal Framework and Literature Catalog"
+message: "If you use the QUIN-AI appraisal rubric, curated literature catalog, or analysis scripts from this repository, please cite our published review in Artificial Intelligence Review."
+type: software
+license:
+  - CC-BY-NC-SA-4.0
+  - MIT
+url: "https://doi.org/10.1007/s10462-026-11768-3"
+repository-code: "https://github.com/kg571852741/Awesome-AI-Digital-Prosthodontics"
+authors:
+  - family-names: "Cheung"
+    given-names: "Ka Lung"
+    affiliation: "Dental Materials Science, Applied Oral Sciences and Community Dental Care, Faculty of Dentistry, The University of Hong Kong, Hong Kong SAR, PR China"
+  - family-names: "Zhang"
+    given-names: "Shanyu"
+    affiliation: "Dental Materials Science, Applied Oral Sciences and Community Dental Care, Faculty of Dentistry, The University of Hong Kong, Hong Kong SAR, PR China"
+  - family-names: "Cho"
+    given-names: "Kiho"
+    affiliation: "Dental Materials Science, Applied Oral Sciences and Community Dental Care, Faculty of Dentistry, The University of Hong Kong, Hong Kong SAR, PR China"
+  - family-names: "Tsoi"
+    given-names: "James K. H."
+    orcid: "https://orcid.org/0000-0002-0698-7155"
+    email: "jkhtsoi@hku.hk"
+    affiliation: "Dental Materials Science, Applied Oral Sciences and Community Dental Care, Faculty of Dentistry, The University of Hong Kong, Hong Kong SAR, PR China"
+keywords:
+  - artificial intelligence
+  - digital dentistry
+  - prosthodontics
+  - CAD/CAM
+  - machine learning
+  - deep learning
+  - QUIN-AI
+  - systematic review
+  - risk of bias
+preferred-citation:
+  type: article
+  title: "Artificial intelligence in digital prosthodontics: a systematic review and risk-of-bias assessment of preclinical evidence"
+  journal: "Artificial Intelligence Review"
+  year: 2026
+  month: 11
+  doi: "10.1007/s10462-026-11768-3"
+  url: "https://doi.org/10.1007/s10462-026-11768-3"
+  authors:
+    - family-names: "Cheung"
+      given-names: "Ka Lung"
+    - family-names: "Zhang"
+      given-names: "Shanyu"
+    - family-names: "Cho"
+      given-names: "Kiho"
+    - family-names: "Tsoi"
+      given-names: "James K. H."
+      orcid: "https://orcid.org/0000-0002-0698-7155"
